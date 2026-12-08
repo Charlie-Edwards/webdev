@@ -10,3 +10,6 @@ function updateAge() {
 }
 
 updateAge();
+
+const url = window.location.href;
+document.getElementById("url").textContent = url;
