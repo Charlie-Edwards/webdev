@@ -11,5 +11,5 @@ function updateAge() {
 
 updateAge();
 
-const url = window.location.href;
+const url = window.location.hostname;
 document.getElementById("url").textContent = url;
