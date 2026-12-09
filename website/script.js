@@ -13,3 +13,6 @@ updateAge();
 
 const url = window.location.hostname;
 document.getElementById("url").textContent = url;
+
+const path = window.location.pathname;
+document.getElementById("path").textContent = path;
